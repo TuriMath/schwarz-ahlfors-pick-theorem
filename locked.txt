@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+79264695ebf0bfddba4b43bbe2e12f1e5bb7f89b4f6c9eaebf251c4ea374a255  Theorems/SchwarzAhlforsPick/A.lean
+8a9e380ca7ef4e2f2b4fea77af23c0243643d4762b1483251e9ec0d834abd129  Theorems/SchwarzAhlforsPick/B.lean
+43aa2f048be924ca3098299ead692989765428d6a73677921c344ba06199ab5c  Theorems/SchwarzAhlforsPick/Equiv.lean
