@@ -1,0 +1,14 @@
+{
+  "slug": "SchwarzAhlforsPick",
+  "issue": "TuriMath/schwarz-ahlfors-pick-theorem#1",
+  "tier": 3,
+  "source": "Kraus-Roth, Conformal metrics, arXiv:0805.2235, Lemma 3.1 (Ahlfors' lemma, planar form on the unit disk)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["IsCompact.exists_isMaxOn", "isLocalMin_of_deriv_deriv_pos", "ContDiffAt.laplacian_add", "InnerProductSpace.laplacian_eq_iteratedFDeriv_complexPlane", "ContDiffAt.log", "Real.log_mul", "ge_of_tendsto"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Maximum principle on |z|<=R<1 applied to lam*(R^2-|z|^2) (zero on the circle); second-derivative test along the two coordinate lines gives Laplacian <= 0 at an interior max of log lam + log(R^2-|z|^2); Delta log(R^2-|z|^2) = -4R^2/(R^2-|z|^2)^2 computed by hand via B.lap. Then R -> 1. No Mathlib lemma on conformal metrics exists. Everything compiled on first or second try."
+}
